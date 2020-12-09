@@ -19,7 +19,7 @@
 
 ### 与 v1.x 不兼容的内容
 - 参数 `endDate` 默认值调整为 `当前日期`
-- 参数 `startDate` 默认值调整为 `endDate 的一年前`
+- 参数 `startDate` 默认值调整为 `当前日期的一年前`
 - 参数 `format` 格式已完全修改
 - 删除参数 `onday` , `unday`，新增 `disableWeek` , `disableDay` 用于设置禁用日期
 - 参数 `data-*` 同步调整
